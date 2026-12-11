@@ -1,0 +1,9 @@
+{
+  "name": "business-improver",
+  "version": "0.1.0",
+  "description": "Specialist agents that improve a business's offer, pricing, customer acquisition, sales, team and profit.",
+  "author": { "name": "h-ai-five" },
+  "homepage": "https://github.com/h-ai-five/business-improver",
+  "repository": "https://github.com/h-ai-five/business-improver",
+  "license": "MIT"
+}

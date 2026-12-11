@@ -1,0 +1,15 @@
+{
+  "name": "h-ai-five",
+  "description": "Claude Code plugins by h-ai-five.",
+  "owner": {
+    "name": "h-ai-five"
+  },
+  "plugins": [
+    {
+      "name": "business-improver",
+      "source": "./",
+      "description": "Specialist agents that improve a business's offer, pricing, customer acquisition, sales, team and profit.",
+      "version": "0.1.0"
+    }
+  ]
+}

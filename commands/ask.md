@@ -1,0 +1,30 @@
+---
+description: Ask a business question and get an answer from the relevant specialists, using the business profile as context
+argument-hint: <question>
+---
+
+Answer this question: $ARGUMENTS
+
+1. **Pick the business.** Look in `businesses/` in the current folder.
+   - If the question names a business, use it. If exactly one exists, use it. If several exist and none is named, ask which one (or "none" for a general answer). Stop until the user answers.
+   - If there is no profile, answer in general terms and add one line suggesting `/business-improver:intake`.
+
+2. **Choose 1–3 specialists** whose description fits the question:
+   - `business-improver:offer-pricing`: offer, prices, tiers, guarantees, payment terms, revenue per customer
+   - `business-improver:customer-acquisition`: leads, channels, outreach, lead magnets, partnerships, CAC/LTV
+   - `business-improver:ads-content`: making and testing ads, content, personal brand, customer-made content
+   - `business-improver:sales`: sales conversations, closing, objections, follow-up, salespeople
+   - `business-improver:team-operations`: systems, bottlenecks, owner time, scaling, automation
+   - `business-improver:people`: hiring, keeping staff, delegation, accountability, incentives
+   - `business-improver:money-profit`: profit, margins, cash flow, owner pay, reinvesting
+   - `business-improver:capital-exits`: valuation, selling all or part, raising money, investors and lenders, paths to wealth
+   - `business-improver:business-selection`: which business, focus, business model vs. goal, switching vs. scaling
+   - `business-improver:launch`: not started yet, first paying customer, launching a new offer with proof
+   - `business-improver:idea-finding`: finding a business idea, a new product, market or customer group, unmet demand
+   - `business-improver:stock-resale`: buying and reselling goods, sourcing, landed cost, consignment, selling stock fast
+   - `business-improver:asset-income`: renting out equipment or space, placed machines or items, small income property, payback on assets
+   - `business-improver:retention`: churn, cancellations, onboarding, keeping customers longer, annual plans
+
+3. **Dispatch them in parallel** with the question and the full profile text (if any). Ask each to answer the question directly, in their Output format, with at most 3 ideas.
+
+4. **Answer** in plain language. Lead with the direct answer in 2–4 lines, then the supporting ideas. Each sourced point names its source as `<agent> > <Knowledge heading>`, with the heading copied exactly. Put anything no specialist's knowledge supports under a final heading `This is not existing in the sources I have`. Do not write files.
