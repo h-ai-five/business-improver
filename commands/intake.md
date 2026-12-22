@@ -10,7 +10,7 @@ Create or update a business profile for: $ARGUMENTS
    - If no name is given, list the folders under `businesses/` in the current folder and ask which one to update, or ask for the name of a new business.
 
 2. **Load or create the profile** at `businesses/<slug>/profile.md` (relative to the current folder, never inside the plugin).
-   - If it exists: show a short summary of it, then ask what has changed and which `unknown` fields the owner can now fill. Update only those.
+   - If it exists: show a short summary of it, then ask what has changed and which `unknown` fields the owner can now fill. Update only those. If the profile lacks a section or field from the template below, add it as `unknown` and ask about it too.
    - If not: create the folder and copy this template exactly, setting `business:` to the name:
 
 @${CLAUDE_PLUGIN_ROOT}/templates/profile.md

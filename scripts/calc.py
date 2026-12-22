@@ -1,6 +1,6 @@
 """Deterministic business numbers for /improve, so the model computes nothing by hand.
 
-Rates may be given as percents (20) or fractions (0.2): any value above 1 in absolute size is a percent.
+Rates are always percents: 20 means 20%, 0.8 means 0.8%.
 
   python calc.py price <price> <unit_cost> <change>        e.g. price 4.5 1.8 20
   python calc.py cac --spend S --customers N
@@ -11,7 +11,7 @@ import argparse, sys
 
 
 def rate(x):
-    return x / 100 if abs(x) > 1 else x
+    return x / 100
 
 
 def price(price, cost, change):
@@ -24,7 +24,7 @@ def price(price, cost, change):
             "breakeven_volume_change": old_margin / new_margin - 1}
 
 
-def cac(spend=None, customers=None, cpl=None, booked=1, showed=1, closed=1):
+def cac(spend=None, customers=None, cpl=None, booked=100, showed=100, closed=100):
     """Cost to win one customer: spend / customers, or cost per lead / (booked × showed × closed)."""
     if spend is not None and customers is not None:
         if customers <= 0:
@@ -53,7 +53,7 @@ def main(argv=None):
     for f in ("spend", "customers", "cpl"):
         c.add_argument("--" + f, type=float)
     for f in ("booked", "showed", "closed"):
-        c.add_argument("--" + f, type=float, default=1)
+        c.add_argument("--" + f, type=float, default=100)
     l = sub.add_parser("ltv"); l.add_argument("revenue", type=float); l.add_argument("margin", type=float); l.add_argument("churn", type=float)
     a = ap.parse_args(argv)
     try:

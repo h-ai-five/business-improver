@@ -14,6 +14,14 @@ Write `unknown` for anything not known. Never guess.
 - Age of business: unknown
 - Owner's role (what the owner does day to day): unknown
 
+## Owner
+- Skills and work history: unknown
+- Other income (job, partner, investments): unknown
+- Free hours per week and when: unknown
+- Unused assets (land, space, vehicles, equipment, audience): unknown
+- Biggest recurring purchases (business or household): unknown
+- Repeated annoyances (slow tasks, things hard to find or buy): unknown
+
 ## Offers & Prices
 - Main offer(s), what the customer gets: unknown
 - Price of each offer: unknown
@@ -25,6 +33,7 @@ Write `unknown` for anything not known. Never guess.
 - Why they buy (problem solved, dream outcome): unknown
 - Average purchase value: unknown
 - Repeat purchases / lifetime value: unknown
+- Biggest customer's share of revenue: unknown
 
 ## Lead Sources
 - Where leads come from (referral, ads, content, outreach, walk-in…): unknown
@@ -42,6 +51,7 @@ Write `unknown` for anything not known. Never guess.
 - Owner hours per week: unknown
 - Capacity limit (max customers / jobs): unknown
 - Key systems / documented processes: unknown
+- Critical suppliers or outside partners (what stops if one fails, any backup): unknown
 
 ## Numbers
 - Revenue per month / year: unknown
