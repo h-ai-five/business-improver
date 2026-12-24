@@ -1,6 +1,6 @@
 # Business Improver
 
-A Claude Code plugin with 16 specialist agents that look at a small business and propose concrete, testable improvements: offer and pricing, customer acquisition, sales, sales teams, retention, ads, content and brand, team and operations, people, money and profit, launch, idea finding, business selection, capital and exits, stock and resale, and asset income.
+A Claude Code plugin with 17 specialist agents that look at a small business and propose concrete, testable improvements: offer design, pricing, customer acquisition, sales, sales teams, retention, ads, content and brand, team and operations, people, money and profit, launch, idea finding, business selection, capital and exits, stock and resale, and asset income.
 
 It finds the main constraint first, asks only the specialists that fit, and writes a ranked list of ideas. Each idea has what to do, why it fits, assumptions, expected effect, a test, keep/stop criteria, risks and the knowledge area it comes from.
 
